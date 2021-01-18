@@ -1,0 +1,1 @@
+the footer lorem ipsum
